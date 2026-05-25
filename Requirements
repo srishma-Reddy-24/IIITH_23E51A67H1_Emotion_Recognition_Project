@@ -1,0 +1,30 @@
+# ================================
+# Multimodal Emotion Recognition
+# Requirements File
+# ================================
+
+# Deep Learning
+tensorflow>=2.12.0
+keras>=2.12.0
+h5py>=3.8.0
+
+# Data Processing
+numpy>=1.23.0
+pandas>=1.5.0
+scipy>=1.10.0
+joblib>=1.2.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Backend / API
+flask>=2.3.0
+flask-cors>=4.0.0
